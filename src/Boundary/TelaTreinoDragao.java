@@ -31,8 +31,7 @@ public class TelaTreinoDragao {
 				case 1:
 					System.out.print(menuTreino);
 					opcTreino = sc.nextInt();
-					ctd.iniciarTreino(dr, opcTreino);
-					
+									
 					if (ctd.iniciarTreino(dr, opcTreino)) {
 				        System.out.println("Treino realizado!");
 				    } else {
